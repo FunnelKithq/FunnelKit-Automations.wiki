@@ -2,16 +2,14 @@
 
 FunnelKit Automations Pro plugin is required. Add code in the beginning.
 
-	/**FunnelKit Automations Pro plugin is required */
+	/** FunnelKit Automations Pro plugin is required */
 	if ( ! class_exists( 'BWFCRM_Contact' ) ) {
 		return;
 	}
 
 Create FunnelKit Automations Contact class instance
 
-	/**
-	 * Contact class object
-	 */
+	/** Contact class object */
 	$contact_obj = BWF_Contacts::get_instance();
 
 Get Contact
