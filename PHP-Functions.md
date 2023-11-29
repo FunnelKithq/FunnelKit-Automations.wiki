@@ -1,10 +1,8 @@
-### PHP functions to interact with FunnelKit Automations CRM Contact
+### PHP functions to interact with FunnelKit Automations Contact
 
 FunnelKit Automations Pro plugin is required. Add code in the beginning.
 
-	/**
-	 * FunnelKit Automations Pro plugin is required
-	 */
+	/**FunnelKit Automations Pro plugin is required */
 	if ( ! class_exists( 'BWFCRM_Contact' ) ) {
 		return;
 	}
@@ -73,7 +71,7 @@ If Contact already exists
 		$state        = $contact->get_state(); // Contact State
 	}
 
-Create a CRM Contact Object. 
+Create a Contact Object. 
 
 	/**
 	 * Can be used to get or update tags lists
