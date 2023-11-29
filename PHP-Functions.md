@@ -1,4 +1,4 @@
-# PHP functions to interact with FunnelKit Automations
+**PHP functions to interact with FunnelKit Automations**
 
 ## Requirements
 
